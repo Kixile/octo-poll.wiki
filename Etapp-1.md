@@ -1,2 +1,2 @@
-* [Prototüüp](https://github.com/Kixile/octo-poll/wiki/Prototüüp)
+* [Prototüüp](http://invis.io/3V288VH7G)
 * Panime üles testkeskkonna. [link](link)
