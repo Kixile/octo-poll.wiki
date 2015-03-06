@@ -12,7 +12,7 @@
 ## Meeskonna rollide kirjeldus
 Esialgne rollijaotus on veel mõnda aega arutlusel.
 * Karl-Sander Häidma - back end
-* Innar Hallik - projekti juht, front and back
+* Innar Hallik - projekti juht, front ja back end
 * Jarmo-Hendrik Hints - front end
 
 #### Arenduse protsess
